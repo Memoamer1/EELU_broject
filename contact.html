@@ -38,7 +38,7 @@
         <div class="contact-grid">
             <div class="contact-form-wrapper glass animate-fade">
                 <h2>Send Us a Message</h2>
-                <form id="contactForm" onsubmit="handleContactSubmit(event)">
+                <form action="#" method="POST">
                     <div class="form-group">
                         <label for="contact-name">Full Name</label>
                         <input type="text" id="contact-name" placeholder="Your full name" required>
@@ -57,10 +57,6 @@
                     </div>
                     <button type="submit" class="btn" style="width: 100%;">Send Message</button>
                 </form>
-                <div id="formSuccess" class="form-success" style="display:none;">
-                    <span class="success-icon">✓</span>
-                    <p>Thank you! Your message has been sent successfully.</p>
-                </div>
             </div>
 
             <div class="contact-info-wrapper">
