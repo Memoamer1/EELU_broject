@@ -835,11 +835,20 @@ footer {
 .size-selector {
     display: flex;
     gap: 10px;
+    flex-wrap: wrap;
 }
 
-.size-btn {
-    width: 48px;
+.size-selector input[type="radio"] {
+    display: none;
+}
+
+.size-label {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 48px;
     height: 48px;
+    padding: 0 12px;
     border: 1px solid var(--glass-border);
     background: transparent;
     color: var(--text-color);
@@ -850,46 +859,33 @@ footer {
     transition: var(--transition);
 }
 
-.size-btn:hover, .size-btn.active {
+.size-label:hover {
+    border-color: var(--accent-color);
+}
+
+.size-selector input[type="radio"]:checked + .size-label {
     background: var(--accent-color);
     color: #000;
     border-color: var(--accent-color);
 }
 
-.quantity-selector {
-    display: flex;
-    align-items: center;
-    gap: 0;
+.qty-input {
+    width: 80px;
+    height: 48px;
+    text-align: center;
+    background: transparent;
     border: 1px solid var(--glass-border);
     border-radius: 8px;
-    width: fit-content;
-    overflow: hidden;
-}
-
-.qty-btn {
-    width: 48px;
-    height: 48px;
-    border: none;
-    background: transparent;
     color: var(--text-color);
-    font-size: 1.2rem;
-    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    font-family: inherit;
+    outline: none;
     transition: var(--transition);
 }
 
-.qty-btn:hover {
-    background: var(--accent-color);
-    color: #000;
-}
-
-.qty-value {
-    width: 50px;
-    text-align: center;
-    font-weight: 600;
-    font-size: 1rem;
-    border-left: 1px solid var(--glass-border);
-    border-right: 1px solid var(--glass-border);
-    line-height: 48px;
+.qty-input:focus {
+    border-color: var(--accent-color);
 }
 
 .add-to-cart-btn {
