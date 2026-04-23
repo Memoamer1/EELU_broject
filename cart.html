@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taher | Cart</title>
+    <meta name="description" content="Review your shopping cart and proceed to checkout.">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav id="navbar" class="scrolled">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="camel_logo.png" alt="Taher logo" class="brand-logo">
+                Taher
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="cart.html" class="active">Cart</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="cart-page container" style="padding-top: 140px; min-height: 70vh;">
+        <div class="section-title">
+            <h1>Your Cart</h1>
+            <div class="underline"></div>
+        </div>
+
+        <!-- Empty Cart State -->
+        <div class="cart-empty" id="cartEmpty">
+            <div class="empty-icon">🛒</div>
+            <h2>Your cart is empty</h2>
+            <p>Looks like you haven't added anything yet.</p>
+            <a href="shop.html" class="btn">Continue Shopping</a>
+        </div>
+
+        <!-- Cart with items -->
+        <div class="cart-content" id="cartContent" style="display:none;">
+            <div class="cart-items" id="cartItems">
+                <!-- Items will be injected by JS -->
+            </div>
+
+            <div class="cart-summary glass">
+                <h3>Order Summary</h3>
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span id="cartSubtotal">EGP 0</span>
+                </div>
+                <div class="summary-row">
+                    <span>Shipping</span>
+                    <span id="cartShipping">EGP 50</span>
+                </div>
+                <div class="summary-row total">
+                    <span>Total</span>
+                    <span id="cartTotal">EGP 0</span>
+                </div>
+                <button class="btn" style="width: 100%; margin-top: 20px;">Proceed to Checkout</button>
+                <a href="shop.html" class="continue-shopping-link">← Continue Shopping</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-logo">
+                <img src="camel_logo.png" alt="Taher logo" class="brand-logo">
+                Taher
+            </div>
+            <div class="social-links">
+                <a href="#">Fb</a>
+                <a href="#">Ig</a>
+                <a href="#">Tw</a>
+            </div>
+            <p class="copyright">&copy; 2026 Taher. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+
+</html>
