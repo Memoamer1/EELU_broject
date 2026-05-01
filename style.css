@@ -1,9 +1,12 @@
 @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
 
+/* ============================================
+   GLOBAL STYLES & VARIABLES
+   ============================================ */
 :root {
     --bg-color: #0c0c0c;
     --text-color: #f5f5f5;
-    --accent-color: #d4af37; /* Metallic Gold */
+    --accent-color: #d4af37;
     --accent-glow: rgba(212, 175, 55, 0.3);
     --glass-bg: rgba(255, 255, 255, 0.05);
     --glass-border: rgba(255, 255, 255, 0.1);
@@ -54,6 +57,9 @@ img {
     border: 1px solid var(--glass-border);
 }
 
+/* ============================================
+   COMMON COMPONENTS
+   ============================================ */
 /* Navbar */
 nav {
     position: fixed;
@@ -105,7 +111,8 @@ nav .container {
     opacity: 0.7;
 }
 
-.nav-links a:hover, .nav-links a.active {
+.nav-links a:hover,
+.nav-links a.active {
     opacity: 1;
     color: var(--accent-color);
 }
@@ -318,7 +325,8 @@ footer {
     opacity: 0.7;
 }
 
-.form-group input, .form-group textarea {
+.form-group input,
+.form-group textarea {
     width: 100%;
     padding: 12px;
     background: rgba(255, 255, 255, 0.05);
@@ -330,12 +338,15 @@ footer {
     font-family: inherit;
 }
 
-.form-group input:focus, .form-group textarea:focus {
+.form-group input:focus,
+.form-group textarea:focus {
     border-color: var(--accent-color);
     background: rgba(255, 255, 255, 0.1);
 }
 
-/* Login Page Specifics */
+/* ============================================
+   LOGIN & SIGNUP PAGE
+   ============================================ */
 .login-page-body {
     height: 100vh;
     display: flex;
@@ -369,7 +380,9 @@ footer {
     margin-top: 1rem;
 }
 
-/* Shop Page Specifics */
+/* ============================================
+   SHOP PAGE
+   ============================================ */
 .shop-header {
     padding-top: 150px;
     text-align: center;
@@ -393,7 +406,8 @@ footer {
     font-size: 0.9rem;
 }
 
-.filter-btn:hover, .filter-btn.active {
+.filter-btn:hover,
+.filter-btn.active {
     background: var(--accent-color);
     color: #000;
     border-color: var(--accent-color);
@@ -401,8 +415,15 @@ footer {
 
 /* Animations */
 @keyframes fadeIn {
-    from { opacity: 0; transform: translateY(20px); }
-    to { opacity: 1; transform: translateY(0); }
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 .animate-fade {
@@ -509,81 +530,9 @@ footer {
     opacity: 0.4;
 }
 
-.about-values {
-    padding: 100px 0;
-    background: #0a0a0a;
-}
-
-.values-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-    gap: 30px;
-}
-
-.value-card {
-    padding: 2.5rem 2rem;
-    border-radius: 12px;
-    text-align: center;
-    transition: var(--transition);
-}
-
-.value-card:hover {
-    transform: translateY(-8px);
-    border-color: var(--accent-color);
-}
-
-.value-icon {
-    font-size: 2rem;
-    color: var(--accent-color);
-    margin-bottom: 20px;
-}
-
-.value-card h3 {
-    font-size: 1.1rem;
-    margin-bottom: 12px;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-}
-
-.value-card p {
-    font-size: 0.9rem;
-    opacity: 0.7;
-    line-height: 1.7;
-}
-
-.about-stats {
-    padding: 80px 0;
-}
-
-.stats-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 30px;
-    text-align: center;
-}
-
-.stat-item {
-    padding: 30px;
-}
-
-.stat-number {
-    display: block;
-    font-size: 2.5rem;
-    font-weight: 800;
-    color: var(--accent-color);
-    margin-bottom: 8px;
-}
-
-.stat-label {
-    font-size: 0.85rem;
-    text-transform: uppercase;
-    letter-spacing: 2px;
-    opacity: 0.6;
-}
-
 .about-cta {
     padding: 100px 0;
-    background: linear-gradient(135deg, rgba(212,175,55,0.08) 0%, transparent 60%);
+    background: linear-gradient(135deg, rgba(212, 175, 55, 0.08) 0%, transparent 60%);
 }
 
 .about-cta h2 {
@@ -721,10 +670,6 @@ footer {
     border-color: var(--accent-color);
 }
 
-.contact-map {
-    padding: 0;
-}
-
 /* ============================================
    PRODUCT DETAIL PAGE
    ============================================ */
@@ -774,7 +719,8 @@ footer {
     object-fit: cover;
 }
 
-.thumb:hover, .thumb.active {
+.thumb:hover,
+.thumb.active {
     border-color: var(--accent-color);
 }
 
@@ -863,7 +809,7 @@ footer {
     border-color: var(--accent-color);
 }
 
-.size-selector input[type="radio"]:checked + .size-label {
+.size-selector input[type="radio"]:checked+.size-label {
     background: var(--accent-color);
     color: #000;
     border-color: var(--accent-color);
@@ -1102,34 +1048,44 @@ footer {
         gap: 1rem;
         font-size: 0.8rem;
     }
+
     .hero h1 {
         font-size: 4rem;
     }
+
     .story-grid {
         grid-template-columns: 1fr;
         gap: 40px;
     }
+
     .story-image {
         order: -1;
     }
+
     .image-accent-border {
         display: none;
     }
+
     .stats-grid {
         grid-template-columns: repeat(2, 1fr);
     }
+
     .contact-grid {
         grid-template-columns: 1fr;
     }
+
     .product-detail-grid {
         grid-template-columns: 1fr;
     }
+
     .cart-content {
         grid-template-columns: 1fr;
     }
+
     .cart-item {
         grid-template-columns: 80px 1fr;
     }
+
     .cart-item-actions {
         grid-column: span 2;
         flex-direction: row;
